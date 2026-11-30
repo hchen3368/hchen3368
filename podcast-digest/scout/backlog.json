@@ -94,5 +94,29 @@
     "episode_key": "first-principles-what-it-takes-to-be-a-great-product-manager-892bcd8a",
     "transcript": "published",
     "first_proposed": "2026-11-23"
+  },
+  {
+    "title": "AI公司，怎样重写核心系统？",
+    "question": "一家高速增长的AI公司，如何在不中断业务的情况下重写核心系统并改变工程师的工作方式？",
+    "question_en": "How can a fast-growing AI company rewrite a core production system without disrupting the business, and how does that change the work of software engineers?",
+    "viewer_value": "观众能学到AI时代真实一线工程团队在技术迁移、可靠性验证和人机协作上的做法，而不是泛泛讨论“程序员会不会失业”。",
+    "viewpoints": [
+      "Python单体迁移到Rust",
+      "用生产流量shadow验证重写",
+      "Claude帮助工程师上手新栈",
+      "可靠性、延迟与CPU成本权衡"
+    ],
+    "category": "科技",
+    "score": 9,
+    "estimated_minutes": 7,
+    "podcast": "The Pragmatic Engineer",
+    "episode": "How Anthropic builds software in 2026 with Katelyn Lesse",
+    "published": "Wed, 25 Nov 2026 17:31:32 GMT",
+    "duration_minutes": 109,
+    "feed": "https://api.substack.com/feed/podcast/458709.rss",
+    "link": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
+    "episode_key": "how-anthropic-builds-software-in-2026-with-katelyn-lesse-e41ae3b2",
+    "transcript": "published",
+    "first_proposed": "2026-11-30"
   }
 ]
